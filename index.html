@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>EasyFood</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="image/foodl.png" type="image/png">
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="nav-left">
+                <img src="image/foodl.png" alt="Logo" class="logo">
+            </div>
+            <div class="nav-right">
+                <input type="text" id="searchInput" placeholder="Search meals...">
+                <button id="searchBtn">Search</button>
+            </div>
+        </nav>
+        <h1>Latest Meals</h1>
+        <div class="meals" id="meals"></div>
+        <h2>Popular Ingredients</h2>
+        <div class="ingredients" id="ingredients"></div>
+        
+  <h1 id="title">Random meals</h1>
+  <div id="photos-container"></div>
+
+
+  <div id="modal">
+    <div id="modal-content" role="dialog" aria-modal="true" aria-labelledby="meal-title">
+      <button type="button" id="close-btn" aria-label="Close">×</button>
+      <div id="modal-body">
+        <img id="meal-image" alt="">
+        <div id="modal-text">
+          <h2 id="meal-title"></h2>
+          <h3>Ingredients</h3>
+          <ul id="ingredients-list"></ul>
+          <h3>Recipe</h3>
+          <p id="meal-instructions"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+        <script src="app.js"></script>
+    </body>
+</html>
