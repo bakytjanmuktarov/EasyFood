@@ -51,8 +51,8 @@ function showMealInfo(meal) {
         }
     }
     modal.style.display = 'flex';
-    document.body.style.overflow = 'hidden'; // страница под окном не прокручивается
-    modalBody.scrollTop = 0; // новый рецепт всегда открывается сверху
+    document.body.style.overflow = 'hidden';
+    modalBody.scrollTop = 0;
 }
 
 function closeModal() {
